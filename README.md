@@ -2,6 +2,7 @@
 
 Aplikasi RT Perumahan Bukit Deltamas: iuran air, keamanan, dan sampah, laporan keuangan, berat sampah per rumah, surat dengan QR, data keluarga, dan pengumuman.
 
+- **Halaman depan:** website umum (sambutan, galeri herbal, sampah per blok, kegiatan, pengumuman, pengurus). Warga dan pengelola masuk lewat tombol **Masuk**.
 - **Tampilan:** repo ini, dijalankan di GitHub Pages dan bisa dipasang di HP.
 - **Server:** `apps-script/Code.gs`, dipasang di Google Sheets milik Gmail RT.
 - **Data:** Google Sheets dan Google Drive milik Gmail RT, tetap privat.
@@ -55,6 +56,17 @@ Menu **Lainnya > Pengaturan**:
 
 Setelah itu buka **Warga**, pilih rumah, isi nomor WA, lalu tekan **Buat PIN dan kirim lewat WA**. Coba dulu dengan 2–3 rumah sebelum dibagikan ke semua warga.
 
+## Mengisi website
+
+Menu **Lainnya > Isi website** (Ketua dan Sekretaris):
+
+- **Galeri herbal:** tambah tanaman, atau mulai dari 8 contoh. Contoh masuk sebagai tersembunyi. Periksa manfaat dan peringatannya dulu, baru tekan Tampilkan.
+- **Kegiatan** dan **foto sampah:** unggah sampai 6 foto sekali kirim. Foto dikecilkan dan data lokasinya dibuang di HP sebelum dikirim. Foto dari petugas dicek dulu sebelum tampil.
+- **Halaman depan:** sambutan, nomor WA resmi RT, jumlah alat.
+- **Pengumuman** hanya muncul di website bila dicentang "Tampilkan juga di website".
+
+Foto disimpan di folder Drive `Kampung Herbal - foto website`. Tiap foto hanya terbuka untuk umum selama ditampilkan. Bukti transfer, nota, TTD, dan stempel ada di folder privat yang terpisah. Website tidak pernah memuat nama warga, iuran, atau data keluarga. Perubahan langsung di Google Sheets muncul paling lambat 10 menit.
+
 ## Siapa bisa apa
 
 | | Ketua | Sekretaris | Bendahara | Warga |
@@ -64,10 +76,11 @@ Setelah itu buka **Warga**, pilih rumah, isi nomor WA, lalu tekan **Buat PIN dan
 | Periksa surat | ya | ya | tidak | ajukan |
 | Setujui atau batalkan surat | ya | tidak | tidak | tidak |
 | Berat sampah | semua rumah | semua rumah | tidak | miliknya |
+| Isi website | ya | ya | tidak | tidak |
 | Pengumuman | ya | ya | baca | baca |
 | Pengaturan, TTD, stempel | ya | tidak | tidak | tidak |
 
-Akun **petugas** hanya membuka menu Sampah (semua rumah) dan membaca pengumuman. Akun ini tidak melihat iuran, keluarga, surat, atau nomor WA.
+Akun **petugas** hanya membuka menu Sampah (semua rumah), mengirim foto untuk dicek, dan membaca pengumuman. Akun ini tidak melihat iuran, keluarga, surat, atau nomor WA.
 
 ## Memperbarui aplikasi
 
