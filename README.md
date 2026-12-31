@@ -41,7 +41,7 @@ Rumah atau catatan yang sudah ada tidak ditimpa, jadi aman bila terpencet dua ka
 ## 4. Pasang tampilannya di GitHub Pages
 
 1. Buka `config.js`, tempel alamat `/exec` di antara tanda petik.
-2. Buat repo baru, unggah semua isi folder ini ke bagian utama repo.
+2. Buat repo baru, unggah semua isi folder ini ke bagian utama repo. GitHub hanya menerima 100 file sekali unggah, jadi unggah `assets/herbal` dan `assets/jalan` lebih dulu, lalu sisanya.
 3. **Settings > Pages > Deploy from a branch**, pilih `main` dan `/ (root)`.
 4. Buka alamat Pages yang muncul, lalu masuk sebagai `ketua` memakai sandi sementara.
 
@@ -60,7 +60,10 @@ Setelah itu buka **Warga**, pilih rumah, isi nomor WA, lalu tekan **Buat PIN dan
 
 Menu **Lainnya > Isi website** (Ketua dan Sekretaris):
 
-- **Galeri herbal:** tambah tanaman, atau mulai dari 8 contoh. Contoh masuk sebagai tersembunyi. Periksa manfaat dan peringatannya dulu, baru tekan Tampilkan.
+- **Galeri herbal:** 87 tanaman masuk otomatis saat **Siapkan awal** dan langsung tampil. Foto dan semua keterangan bisa diubah. Tekan **Tandai ditanam** untuk tanaman yang memang ada di kampung.
+- **Jalan tematik:** 9 jalan masuk bersamaan. Foto papan, tema, nomor blok, dan daftar tanamannya bisa diubah.
+- Isian awal hanya masuk sekali. Yang sudah diubah tidak ditimpa, yang sudah dihapus tidak muncul lagi.
+- Foto bawaan ada di `assets/herbal` dan `assets/jalan`. Foto pengganti masuk ke Drive, dan keterangan sumber fotonya hilang otomatis. Jangan hapus keterangan sumber selama fotonya masih dipakai.
 - **Kegiatan** dan **foto sampah:** unggah sampai 6 foto sekali kirim. Foto dikecilkan dan data lokasinya dibuang di HP sebelum dikirim. Foto dari petugas dicek dulu sebelum tampil.
 - **Halaman depan:** sambutan, nomor WA resmi RT, jumlah alat.
 - **Pengumuman** hanya muncul di website bila dicentang "Tampilkan juga di website".
