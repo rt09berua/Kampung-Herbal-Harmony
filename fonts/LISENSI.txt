@@ -1,0 +1,2 @@
+surat.ttf dan surat-tebal.ttf adalah turunan (dipangkas dan diubah ke TrueType) dari TeX Gyre Bonum,
+karya GUST e-foundry, di bawah GUST Font License: https://www.gust.org.pl/projects/e-foundry/licenses
