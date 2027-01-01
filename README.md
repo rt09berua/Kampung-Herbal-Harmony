@@ -30,6 +30,10 @@ Rumah atau catatan yang sudah ada tidak ditimpa, jadi aman bila terpencet dua ka
 
 **Lakukan ini sebelum aplikasi pertama kali dibuka**, karena tagihan bulan berjalan dibuat dari nominal di lembar Rumah.
 
+### Data warga (anggota keluarga)
+
+File `Data_Warga.gs` juga dikirim terpisah dan **tidak boleh diunggah ke GitHub**. Caranya sama: tempel sebagai skrip baru `Data_Warga`, simpan, muat ulang Sheet, pilih **Kampung Herbal > Isi data warga**, lalu hapus lagi skripnya. Tiap rumah hanya diisi sekali, jadi perbaikan pengurus tidak tertimpa. Perbaikan anggota keluarga dilakukan dari aplikasi. Nomor yang diawali huruf R dipakai untuk rumah di Jl. Berua Raya, misalnya `R20`.
+
 ## 3. Pasang sebagai Web app
 
 1. Di Apps Script: **Deploy > New deployment**, pilih jenis **Web app**.
@@ -84,6 +88,8 @@ Foto disimpan di folder Drive `Kampung Herbal - foto website`. Tiap foto hanya t
 | Pengaturan, TTD, stempel | ya | tidak | tidak | tidak |
 
 Akun **petugas** hanya membuka menu Sampah (semua rumah), mengirim foto untuk dicek, dan membaca pengumuman. Akun ini tidak melihat iuran, keluarga, surat, atau nomor WA.
+
+Akun **pendamping** dipakai orang yang membantu Ketua RT. Ketua mengaktifkan dan mematikannya di **Lainnya > Pengaturan > Akun pendamping**. Akun ini melihat menu yang sama dengan Ketua tetapi tidak bisa mengubah apa pun, dan pembatasannya dijaga di server. NIK, agama, nomor WA, foto bukti transfer, nota, dan tanda tangan tidak dikirim ke akun ini. Waktu masuknya tercatat di lembar Log.
 
 ## Memperbarui aplikasi
 
